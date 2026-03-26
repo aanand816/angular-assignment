@@ -1,0 +1,20 @@
+<div class="api-page">
+    <h2>📡 Live API Data</h2>
+    <p>
+        Posts fetched from
+        <a href="https://jsonplaceholder.typicode.com" target="_blank">
+            JSONPlaceholder
+        </a>
+    </p>
+
+    <div *ngIf="loading" class="status">Loading posts...</div>
+    <div *ngIf="error" class="status error">{{ error }}</div>
+
+    <div class="grid" *ngIf="!loading && !error">
+        <div class="post-card" *ngFor="let post of posts">
+            <span class="post-id">#{{ post.id }}</span>
+            <h4>{{ post.title | titlecase }}</h4>
+            <p>{{ post.body }}</p>
+        </div>
+    </div>
+</div>

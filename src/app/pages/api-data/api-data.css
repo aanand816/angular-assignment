@@ -1,0 +1,49 @@
+.api-page {
+    padding: 1rem;
+}
+
+h2 {
+    color: #1a1a2e;
+}
+
+.status {
+    text-align: center;
+    font-size: 1.1rem;
+    margin: 2rem 0;
+}
+
+.error {
+    color: #e94560;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 1rem;
+    margin-top: 1.5rem;
+}
+
+.post-card {
+    background: #fff;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    padding: 1rem;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.06);
+}
+
+.post-id {
+    font-size: 0.8rem;
+    color: #aaa;
+}
+
+.post-card h4 {
+    margin: 0.4rem 0;
+    color: #1a1a2e;
+    font-size: 0.95rem;
+}
+
+.post-card p {
+    font-size: 0.85rem;
+    color: #666;
+    line-height: 1.5;
+}

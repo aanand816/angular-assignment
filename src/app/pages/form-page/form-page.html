@@ -1,0 +1,47 @@
+<div class="form-page">
+    <h2>📝 Contact Form</h2>
+
+    <div class="success-box" *ngIf="successMessage">{{ successMessage }}</div>
+
+    <form [formGroup]="contactForm" (ngSubmit)="onSubmit()" novalidate>
+
+        <div class="form-group">
+            <label for="name">Full Name *</label>
+            <input id="name" type="text" formControlName="name" placeholder="John Doe">
+            <div class="error" *ngIf="name?.invalid && (name?.dirty || submitted)">
+                <span *ngIf="name?.errors?.['required']">Name is required.</span>
+                <span *ngIf="name?.errors?.['minlength']">Name must be at least 3 characters.</span>
+            </div>
+        </div>
+
+        <div class="form-group">
+            <label for="email">Email Address *</label>
+            <input id="email" type="email" formControlName="email" placeholder="you@example.com">
+            <div class="error" *ngIf="email?.invalid && (email?.dirty || submitted)">
+                <span *ngIf="email?.errors?.['required']">Email is required.</span>
+                <span *ngIf="email?.errors?.['email']">Please enter a valid email.</span>
+            </div>
+        </div>
+
+        <div class="form-group">
+            <label for="subject">Subject *</label>
+            <input id="subject" type="text" formControlName="subject" placeholder="Feedback / Question">
+            <div class="error" *ngIf="subject?.invalid && (subject?.dirty || submitted)">
+                <span *ngIf="subject?.errors?.['required']">Subject is required.</span>
+            </div>
+        </div>
+
+        <div class="form-group">
+            <label for="message">Message *</label>
+            <textarea id="message" formControlName="message" rows="5"
+                placeholder="Write your message here..."></textarea>
+            <div class="error" *ngIf="message?.invalid && (message?.dirty || submitted)">
+                <span *ngIf="message?.errors?.['required']">Message is required.</span>
+                <span *ngIf="message?.errors?.['minlength']">Message must be at least 10 characters.</span>
+            </div>
+        </div>
+
+        <button type="submit" [disabled]="contactForm.pristine">Send Message</button>
+
+    </form>
+</div>
