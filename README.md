@@ -130,7 +130,7 @@ Example (GitHub Pages):
 3. Update this README with your live URL, for example:
 
    ```markdown
-   Live Demo: https://aanand816.github.io/angular-assignment/
+   Live Demo: https://angular-assignment-lilac.vercel.app/
    ```
 
 ---
